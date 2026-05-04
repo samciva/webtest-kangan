@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>The Saddle Club · History, Fandom & Synopsis</title>
+    <!-- Elegant, nostalgic style inspired by equestrian warmth -->
+    <style>
+        * {
+            margin: 10;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #ce8a0b;
+            background-image: radial-gradient(circle at 20% 30%, rgba(210, 180, 140, 0.15) 0%, transparent 40%),
+                              radial-gradient(circle at 80% 70%, rgba(160, 120, 80, 0.1) 0%, transparent 45%);
+            font-family: 'Georgia', 'Times New Roman', 'Palatino', serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            min-height: 100vh;
+            padding: 2rem 1.5rem;
+            color: #3b2e1e;
+            line-height: 1.6;
+        }
+
+        .page-wrapper {
+            max-width: 1050px;
+            width: 100%;
+            background: rgba(255, 250, 242, 0.85);
+            backdrop-filter: blur(12px);
+            background: #fffbf2;
+            border-radius: 2.5rem 2.5rem 2rem 2rem;
+            box-shadow: 0 20px 40px rgba(100, 70, 40, 0.2), 0 6px 12px rgba(0,0,0,0.08);
+            padding: 2.8rem 2.5rem;
+            border: 1px solid #e7d3b5;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            border-bottom: 2px dashed #c9a87c;
+            padding-bottom: 1.8rem;
+        }
+
+        .show-title {
+            font-size: 6.5rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: #5a3e1a;
+            text-shadow: 2px 2px 0 rgba(220, 190, 140, 0.4);
+            font-family: 'Trebuchet MS', 'Georgia', sans-serif;
+            text-transform: uppercase;
+            word-spacing: 6px;
+            margin-bottom: 0.25rem;
+        }
+
+        .subtitle {
+            font-style: italic;
+            font-size: 1.4rem;
+            color: #7b5e3b;
+            margin-top: 0.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .subtitle span {
+            font-size: 1.8rem;
+            opacity: 0.8;
+        }
+
+        .hero-badge {
+            background: #dbbd91;
+            color: #2e2412;
+            padding: 0.3rem 1.8rem;
+            border-radius: 30px;
+            display: inline-block;
+            font-size: 1.1rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-top: 0.8rem;
+            background: #ecd5b0;
+            border: 1px solid #b28b5a;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin: 2rem 0 1.2rem 0;
+            color: #4b3416;
+            border-left: 8px solid #b28b5a;
+            padding-left: 1.2rem;
+            font-weight: 600;
+            background: linear-gradient(to right, #f3e5d0, transparent);
+        }
+
+        .history-grid, .fandom-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: flex-start;
+        }
+
+        .history-text {
+            flex: 1 1 55%;
+            font-size: 1.15rem;
+            text-align: justify;
+        }
+
+        .history-card {
+            flex: 1 1 38%;
+            background: #f3e5d0;
+            border-radius: 2rem 1rem 2rem 1rem;
+            padding: 1.5rem;
+            border: 1px solid #cfb387;
+            box-shadow: 0 8px 16px rgba(130, 90, 50, 0.15);
+            background: #faf3e5;
+        }
+
+        .fact-item {
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+
+        .fact-label {
+            font-weight: bold;
+            color: #5c3f1f;
+            display: inline-block;
+            width: 100px;
+        }
+
+        .synopsis-box {
+            background: #efe0cd;
+            border-radius: 2rem;
+            padding: 1.8rem 2rem;
+            margin: 1.8rem 0 1rem;
+            border: 1px solid #b49460;
+            box-shadow: inset 0 0 12px rgba(190, 150, 80, 0.2);
+            font-size: 1.1rem;
+        }
+
+        .character-trio {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2.5rem;
+            margin: 2rem 0 1.5rem;
+        }
+
+        .character {
+            background: #99d50d;
+            padding: 1.2rem 1rem;
+            border-radius: 3rem 1rem 3rem 1rem;
+            text-align: center;
+            flex: 1 1 160px;
+            border: 1px solid #debc82;
+            box-shadow: 0 6px 12px rgba(150, 110, 50, 0.1);
+            transition: transform 0.2s ease;
+        }
+
+        .character:hover {
+            transform: translateY(-5px);
+        }
+
+        .char-name {
+            font-weight: bold;
+            font-size: 1.6rem;
+            color: #3b342d;
+            display: block;
+        }
+
+        .char-horse {
+            font-style: italic;
+            color: #7b5f3a;
+            margin-top: 0.2rem;
+        }
+
+        .horse-icon {
+            font-size: 2.2rem;
+            display: block;
+            margin-bottom: 0.4rem;
+        }
+
+        .fandom-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.8rem;
+            margin-top: 1.5rem;
+        }
+
+        .fandom-text {
+            flex: 2 1 55%;
+        }
+
+        .fandom-quote {
+            flex: 1 1 35%;
+            background: #ddc29f;
+            padding: 1.5rem;
+            border-radius: 1.5rem;e
+            font-style: italic;
+            font-size: 1.15rem;
+            display: flex;
+            align-items: center;
+            border-left: 45px solid #8b6b45;
+            background: #f7ecdb;
+        }
+
+        footer {
+            margin-top: 2.8rem;
+            text-align: center;
+            color: #5f4a30;
+            font-size: 0.95rem;
+            border-top: 1px solid #dac29e;
+            padding-top: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .heart {
+            color: #b9896b;
+        }
+
+        a {
+            color: #6b4a24;
+            text-decoration: none;
+            border-bottom: 1px dotted #b49460;
+        }
+
+        a:hover {
+            color: #3d2b13;
+            border-bottom: 1px solid #8b6b45;
+        }
+
+        @media (max-width: 680px) {
+            .page-wrapper {
+                padding: 1.8rem 1.2rem;
+            }
+            .show-title {
+                font-size: 2.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+        <header>
+            <h1 class="show-title">🐎 The Saddle Club</h1>
+            <div class="subtitle">
+                <span>🏇</span> Pine Hollow · Friendship · Adventure <span>🏇</span>
+            </div>
+            <div class="hero-badge">AUSTRALIAN TV SERIES · 2001–2009</div>
+        </header>
+
+        <!-- HISTORY SECTION -->
+        <section>
+            <h1>The best TV show ever 🤩</h1>
+            <h2>📜 History of the Show</h2>
+            <div class="history-grid">
+                <div class="history-text">
+                    <p><strong>The Saddle Club</strong> galloped onto television screens in 2001, co-produced by Australia’s <em>Crawford Productions</em> and Canada’s <em>Protocol Entertainment</em>. Based on the beloved book series by <strong>Bonnie Bryant</strong> (first published in 1988), the show brought the equestrian adventures to life with an Australian twist—filmed primarily in the scenic countryside of Victoria, around the Yarra Valley and the historic <em>Westerfield</em> property.</p>
+                    <p style="margin-top:1rem;">The series originally aired on ABC TV in Australia and later found a global audience through networks like YTV (Canada), Discovery Kids (US), and Pop Girl (UK). With three distinct seasons and a talented rotating cast, it became one of the most successful Australian children's drama exports. The first two seasons starred <strong>Keenan MacWilliam</strong> (Carole), <strong>Sophie Bennett</strong> (Stevie), and <strong>Lara Jean Marshall</strong> (Lisa). Season 3 introduced a refreshed trio while keeping the Pine Hollow spirit alive.</p>
+                </div>
+                <div class="history-card">
+                    <div class="fact-item"><span class="fact-label">📺 First aired:</span> 2001</div>
+                    <div class="fact-item"><span class="fact-label">📚 Based on:</span> Books by Bonnie Bryant</div>
+                    <div class="fact-item"><span class="fact-label">🎬 Filmed in:</span> Victoria, Australia</div>
+                    <div class="fact-item"><span class="fact-label">📖 Seasons:</span> 3 (78 episodes)</div>
+                    <div class="fact-item"><span class="fact-label">🌍 Broadcast:</span> 100+ countries</div>
+                    <div class="fact-item"><span class="fact-label">🐴 Theme song:</span> "Hello World"</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SYNOPSIS + MAIN CHARACTERS -->
+        <section>
+            <h2>📖 Synopsis & The Pine Hollow Spirit</h2>
+            <div class="synopsis-box">
+                <p>At <strong>Pine Hollow Stables</strong>, three best friends form an unbreakable bond known as <em>The Saddle Club</em>. The only rule? You must be <strong>horse-crazy</strong> and willing to help each other through thick and thin. Together, Carole Hanson (the natural rider), Stevie Lake (the daring trickster), and Lisa Atwood (the dedicated newcomer) navigate friendship dramas, riding competitions, stable chores, and the mysteries surrounding their beloved horses. From gymkhanas to cross-country trails, every day is a new chance to prove that loyalty and teamwork matter more than winning. Later, the legacy continues with new members who honor the same code.</p>
+            </div>
+            
+            <div class="character-trio">
+                <div class="character">
+                    <span class="horse-icon">🐴</span>
+                    <span class="char-name">Carole Hanson</span>
+                    <span class="char-horse">Starlight · bay gelding</span>
+                    <p style="font-size:0.9rem; margin-top:0.4rem;">Compassionate & skilled rider</p>
+                </div>
+                <div class="character">
+                    <span class="horse-icon">🌟</span>
+                    <span class="char-name">Stevie Lake</span>
+                    <span class="char-horse">Belle · spirited mare</span>
+                    <p style="font-size:0.9rem; margin-top:0.4rem;">Witty, bold & full of pranks</p>
+                </div>
+                <div class="character">
+                    <span class="horse-icon">🍂</span>
+                    <span class="char-name">Lisa Atwood</span>
+                    <span class="char-horse">Prancer · thoroughbred</span>
+                    <p style="font-size:0.9rem; margin-top:0.4rem;">Determined & elegant equestrian</p>
+                </div>
+            </div>
+            <p style="text-align:center; color:#5d4325;"><em>“The Saddle Club. We help each other. Always.”</em></p>
+        </section>
+
+        <!-- FANDOM & LEGACY -->
+        <section>
+            <h2>🌟 Fandom & Lasting Legacy</h2>
+            <div class="fandom-section">
+                <div class="fandom-text">
+                    <p>More than two decades after its debut, <strong>The Saddle Club</strong> maintains a passionate, cross-generational fanbase. Devoted viewers celebrate the series through fan fiction, nostalgic watch parties, equestrian fan art, and active social media communities on Instagram, Tumblr, and TikTok. The show’s themes of empathy, animal connection, and resilient friendship continue to attract new young riders.</p>
+                    <p style="margin-top:1rem;">Fan conventions and online reunions have kept the cast close to their audience. Many fans credit the series with inspiring their own horse riding journeys. The catchy soundtrack, including “Hello World” and “Together We Are,” still evokes instant nostalgia. In Australia, <em>The Saddle Club</em> is recognised as a foundational piece of early-2000s children’s television that championed strong female leads and outdoor adventure.</p>
+                    <p style="margin-top:1rem;"><strong>📌 Fandom highlights:</strong> Pine Hollow fan forums, Etsy fan merchandise, #TheSaddleClub hashtag with millions of views, and annual rewatch trends.</p>
+                </div>
+                <div class="fandom-quote">
+                    <p>“I started riding because of Carole, Stevie, and Lisa. The Saddle Club taught me that a true friend is someone who shows up at the stable even when it rains.” – a fan from Melbourne</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUICK EPISODE / SYNOPIS HIGHLIGHT (as requested) -->
+        <section style="margin-top: 2rem;">
+            <h2>🎬 Signature Episode Moments</h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 1.2rem; margin-top: 1rem;">
+                <div style="flex: 1; min-width: 200px; background: #f9f0e1; border-radius: 1.5rem; padding: 1.2rem;">
+                    <strong>🏆 "Horse Shy" (S1E1)</strong>
+                    <p style="font-size:0.95rem;">Carole and Stevie help Lisa overcome her fear after a riding accident. The Saddle Club is officially born with a pinky swear.</p>
+                </div>
+                <div style="flex: 1; min-width: 200px; background: #f9f0e1; border-radius: 1.5rem; padding: 1.2rem;">
+                    <strong>🌲 "Trail Ride" (S1E5)</strong>
+                    <p style="font-size:0.95rem;">The girls get lost during a trail competition and must rely on their horses and each other to find their way back before dusk.</p>
+                </div>
+                <div style="flex: 1; min-width: 200px; background: #f9f0e1; border-radius: 1.5rem; padding: 1.2rem;">
+                    <strong>🎭 "Bridle Path" (S2E4)</strong>
+                    <p style="font-size:0.95rem;">A misunderstanding threatens the trio's friendship, but a dramatic rescue involving a loose horse reminds them of their bond.</p>
+                </div>
+            </div>
+            <p style="margin-top: 1.5rem; font-style: italic; text-align: right; color: #624c34;">…and 75 more adventures across three beautiful seasons.</p>
+        </section>
+
+        <footer>
+            <div>🐎 <span class="heart">❤️</span> The Saddle Club · A timeless Australian treasure</div>
+            <div style="font-size:0.9rem;">Based on the books by <a href="#">Bonnie Bryant</a> · TV adaptation by Crawfords & Protocol</div>
+        </footer>
+    </div>
+</body>
+</html>
